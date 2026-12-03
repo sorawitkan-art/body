@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สินค้าทั้งหมด — Body Scent</title>
+  <meta name="description" content="น้ำหอมฉีดตัวและโรลออน Body Scent เลือกกลิ่นตามมู้ดที่ใช่ Fresh, Sweet, Confident และ Romance">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Page-specific styles (products) */
+    .page-title {
+      font-size: var(--text-2xl);
+      margin-bottom: 0;
+    }
+
+    .page-intro {
+      margin-top: var(--space-3);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html" aria-current="page">สินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1 class="page-title">สินค้าทั้งหมด</h1>
+        <span class="mood-mark"></span>
+        <p class="page-intro">เลือกกลิ่นตามมู้ดที่ใช่ ทั้งน้ำหอมฉีดตัวและโรลออน</p>
+      </div>
+
+      <div id="filter-bar" role="group" aria-label="กรองสินค้าตามมู้ด"></div>
+
+      <div id="product-list" class="product-grid" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Body Scent</span>
+      <span>&copy; 2026 Body Scent</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

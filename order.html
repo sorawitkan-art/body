@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สั่งซื้อสินค้า — Body Scent</title>
+  <meta name="description" content="สั่งซื้อน้ำหอมฉีดตัวและโรลออน Body Scent">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Page-specific styles (order) */
+    .order-wrap {
+      max-width: 36rem;
+      margin-inline: auto;
+    }
+
+    .page-title {
+      font-size: var(--text-2xl);
+      margin-bottom: 0;
+    }
+
+    .page-intro {
+      margin-top: var(--space-3);
+    }
+
+    .form-field {
+      margin-bottom: var(--space-3);
+    }
+
+    .form-hint {
+      margin: 0.5rem 0 0;
+      font-size: var(--text-sm);
+      color: var(--beige-deep);
+    }
+
+    .optional {
+      color: var(--beige-deep);
+    }
+
+    textarea {
+      min-height: 7rem;
+      resize: vertical;
+      line-height: 1.7;
+    }
+
+    .form-actions {
+      margin-top: var(--space-4);
+    }
+
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: var(--space-4);
+      font-size: var(--text-sm);
+      color: var(--beige-deep);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="order-wrap">
+        <div class="section-head">
+          <h1 class="page-title">สั่งซื้อสินค้า</h1>
+          <span class="mood-mark"></span>
+          <p class="page-intro">กรอกข้อมูลด้านล่างเพื่อยืนยันการสั่งซื้อ</p>
+        </div>
+
+        <form id="orderForm">
+          <div class="form-field">
+            <label for="customerName">ชื่อลูกค้า</label>
+            <input type="text" id="customerName" name="customerName" autocomplete="name" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact">เบอร์โทร / Line</label>
+            <input type="text" id="contact" name="contact" required>
+          </div>
+
+          <div class="form-field">
+            <label for="items">รายการสินค้า</label>
+            <textarea id="items" name="items" rows="2" required></textarea>
+            <p class="form-hint">ถ้าสั่งหลายรายการ แก้รายการและจำนวนเงินรวมได้ที่ช่องนี้และช่องถัดไป</p>
+          </div>
+
+          <div class="form-field">
+            <label for="total">จำนวนเงินรวม (บาท)</label>
+            <input type="text" id="total" name="total" inputmode="numeric" required>
+          </div>
+
+          <div class="form-field">
+            <label for="note">หมายเหตุ <span class="optional">(ไม่บังคับ)</span></label>
+            <textarea id="note" name="note" rows="3"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--accent btn--block">ยืนยันสั่งซื้อ</button>
+          </div>
+        </form>
+
+        <a class="back-link" href="product.html">กลับไปเลือกสินค้า</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Body Scent</span>
+      <span>&copy; 2026 Body Scent</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

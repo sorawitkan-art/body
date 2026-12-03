@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ขอบคุณที่สั่งซื้อ — Body Scent</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Page-specific styles (thank you) */
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      min-height: 100svh;
+    }
+
+    .thanks {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-5) var(--space-3);
+    }
+
+    .thanks-inner {
+      width: 100%;
+      max-width: 36rem;
+      padding: var(--space-5) var(--space-4);
+      border: var(--line);
+      text-align: center;
+    }
+
+    .thanks-inner h1 {
+      margin-bottom: 0;
+      font-size: var(--text-2xl);
+    }
+
+    .thanks-inner p {
+      margin: var(--space-3) auto var(--space-4);
+      color: var(--beige-deep);
+    }
+
+    @media (max-width: 600px) {
+      .thanks-inner {
+        padding: var(--space-5) var(--space-2);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="thanks">
+    <div class="thanks-inner">
+      <h1>ขอบคุณที่สั่งซื้อ</h1>
+      <span class="mood-mark" style="margin-inline: auto;"></span>
+      <p>เราได้รับรายการสั่งซื้อของคุณเรียบร้อยแล้ว</p>
+      <a class="btn" href="index.html">กลับหน้าแรก</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Body Scent</span>
+      <span>&copy; 2026 Body Scent</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
